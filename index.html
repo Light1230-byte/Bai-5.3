@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIT-HCMUE Shop</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* --- BẮT ĐẦU CSS TÙY CHỈNH THEO SÁCH --- */
+
+        /* Định dạng phần Header */
+        .hh-header {
+            position: relative;
+            height: 170px;
+            margin-bottom: 20px;
+        }
+
+        /* Logo nằm góc phải */
+        .hh-logo {
+            position: absolute;
+            right: 0px;
+            width: 400px; /* Kích thước logo theo sách */
+            top: 10px;    /* Canh lề trên */
+        }
+
+        /* Tên công ty */
+        .hh-company {
+            font-family: Impact, sans-serif; /* Font chữ đậm đà */
+            font-size: 35px;
+            text-shadow: 0 0 2px black; /* Tạo bóng chữ */
+            position: absolute;
+            top: 45px;
+            padding-bottom: 2px;
+            border-bottom: 1px dotted gray; /* Đường kẻ chấm bi bên dưới */
+        }
+
+        /* Slogan */
+        .hh-slogan {
+            position: absolute;
+            top: 90px;
+            font-style: italic;
+            color: #555;
+        }
+
+        /* Khung chứa nội dung chính (Sheet) */
+        .hh-sheet {
+            box-shadow: 0 0 5px lightgray; /* Đổ bóng nhẹ cho khung */
+            border-radius: 10px;           /* Bo tròn góc */
+            padding: 20px;
+            position: relative;
+            background-color: white;
+            margin-top: 10px;
+        }
+
+        /* --- CSS CHO CỘT BÊN TRÁI (ASIDE) --- */
+        .hh-card {
+            margin-bottom: 15px; /* Khoảng cách giữa các khối */
+        }
+
+        .hh-cart-list {
+            padding-left: 0;
+            list-style: none;
+            font-size: 0.9rem;
+        }
+        
+        .hh-cart-list li {
+            margin-bottom: 5px;
+        }
+
+        /* --- CSS CHO DANH SÁCH SẢN PHẨM --- */
+        .hh-product {
+            text-align: center;
+        }
+        
+        /* Ảnh sản phẩm */
+        .hh-product .card-body img {
+            padding: 10px;
+            height: 150px;       /* Cố định chiều cao ảnh */
+            object-fit: contain; /* Giữ tỉ lệ ảnh không bị méo */
+            max-width: 100%;
+        }
+
+        .card-footer {
+            font-weight: bold;
+            color: #d9534f; /* Màu đỏ nhẹ cho giá tiền */
+        }
+
+        /* --- KẾT THÚC CSS --- */
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header class="hh-header">
+            <h1 class="hh-company">FIT-HCMUE Shop</h1>
+            <h5 class="hh-slogan">Bring knowledge to everyone</h5>
+            <img class="hh-logo" src="images/header-object.png" alt="Logo Mẫu" 
+                 onerror="this.src='https://via.placeholder.com/400x150?text=Logo+Image'">
+        </header>
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-light rounded shadow-sm mb-4">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="#">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Giới thiệu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Liên hệ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Góp ý</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Hỏi đáp</a></li>
+                    </ul>
+                    <form class="d-flex">
+                        <a href="#" class="nav-link">Tài khoản</a>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+        <div class="hh-sheet row">
+            
+            <aside class="col-md-3">
+                
+                <div class="card hh-card">
+                    <div class="card-header bg-warning text-white">
+                        <i class="fas fa-shopping-cart"></i> <strong>Giỏ hàng</strong>
+                    </div>
+                    <div class="card-body row align-items-center">
+                        <div class="col-4">
+                            <img src="images/shoppingcart.gif" class="img-fluid" alt="Cart"
+                                 onerror="this.src='https://via.placeholder.com/50?text=Cart'">
+                        </div>
+                        <div class="col-8">
+                            <ul class="hh-cart-list mb-0">
+                                <li>10 sản phẩm</li>
+                                <li><strong>5,000,000 đ</strong></li>
+                                <li><a href="#" class="text-decoration-none">Xem giỏ hàng</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card hh-card">
+                    <div class="card-header bg-primary text-white">
+                        <i class="fab fa-apple"></i> <strong>Tìm kiếm</strong>
+                    </div>
+                    <div class="card-body">
+                        <form>
+                            <div class="input-group">
+                                <input type="text" class="form-control" placeholder="Keywords">
+                                <button class="btn btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="card hh-card">
+                    <div class="card-header bg-success text-white">
+                        <i class="fas fa-list"></i> <strong>Chủng loại</strong>
+                    </div>
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                            Điện thoại <span class="badge bg-primary rounded-pill">55</span>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">Laptop</a>
